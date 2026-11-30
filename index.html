@@ -3,30 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HuniScope AI — Property GeoAI for Smarter Decisions</title>
-  <meta name="description" content="Evolusi Marketplace Properti: Dari 'Katanya' Menjadi 'Nyatanya' Berbasis Sains Geospasial & AI. Rilis Stage 1 Kuartal 1 2027 — Coba Versi Beta sekarang." />
+  <title>HuniScope AI : Property GeoAI for Smarter Decisions</title>
+  <meta name="description" content="HuniScope AI : Property GeoAI for Smarter Decisions — Evolusi Marketplace Properti dari 'Katanya' Menjadi 'Nyatanya' Berbasis Sains Geospasial & AI. Rilis Stage 1 Kuartal 1 2027." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --navy-950: #030914;
-      --navy-900: #061326;
-      --navy-800: #0b213d;
-      --navy-700: #113259;
-      --emerald-900: #042f26;
-      --emerald-700: #047857;
+      --navy-950: #020711;
+      --navy-900: #051122;
+      --navy-800: #0a1f3a;
+      --navy-700: #103056;
+      --emerald-950: #02211b;
+      --emerald-800: #065f46;
+      --emerald-600: #059669;
       --emerald-500: #10b981;
       --emerald-400: #34d399;
       --emerald-300: #6ee7b7;
       --cyan-300: #67e8f9;
+      --gold-300: #fde68a;
       --text-primary: #f8fafc;
       --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
-      --glass-bg: rgba(7, 20, 38, 0.68);
-      --glass-border: rgba(52, 211, 153, 0.24);
-      --glass-highlight: rgba(110, 231, 183, 0.12);
+      --glass-border: rgba(52, 211, 153, 0.25);
     }
 
     * {
@@ -38,13 +38,13 @@
     html, body {
       min-height: 100%;
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: radial-gradient(circle at 18% 15%, #0b2d39 0%, #061529 45%, #030812 100%);
+      background: radial-gradient(circle at 20% 10%, #0b333d 0%, #06162b 46%, #020711 100%);
       color: var(--text-primary);
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Animated DEM & Property Wireframe Canvas */
+    /* Full-Screen Animated DEM & Isometric Property Wireframe Canvas */
     #geo-canvas {
       position: fixed;
       inset: 0;
@@ -54,46 +54,91 @@
       pointer-events: none;
     }
 
-    /* Ambient Emerald-Navy Glow Orbs */
-    .ambient-glow {
+    /* Ambient Luxury Emerald-Navy Aura */
+    .ambient-orb {
       position: fixed;
       border-radius: 50%;
-      filter: blur(110px);
+      filter: blur(120px);
       z-index: 0;
       pointer-events: none;
       opacity: 0.45;
-      animation: floatGlow 14s ease-in-out infinite alternate;
+      animation: orbDrift 16s ease-in-out infinite alternate;
     }
 
-    .glow-1 {
-      width: 480px;
-      height: 480px;
-      background: radial-gradient(circle, rgba(16, 185, 129, 0.45), transparent 70%);
-      top: -120px;
-      right: -80px;
+    .orb-emerald {
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.46), transparent 70%);
+      top: -140px;
+      right: -100px;
     }
 
-    .glow-2 {
-      width: 540px;
-      height: 540px;
-      background: radial-gradient(circle, rgba(14, 116, 144, 0.4), transparent 70%);
-      bottom: -160px;
-      left: -120px;
-      animation-delay: -6s;
+    .orb-navy {
+      width: 580px;
+      height: 580px;
+      background: radial-gradient(circle, rgba(14, 116, 144, 0.42), transparent 70%);
+      bottom: -180px;
+      left: -140px;
+      animation-delay: -7s;
     }
 
-    @keyframes floatGlow {
+    @keyframes orbDrift {
       0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(-25px, 20px) scale(1.08); }
+      100% { transform: translate(-28px, 22px) scale(1.08); }
     }
 
-    /* Top Telemetry Bar */
+    /* Top Official Slogan Bar */
+    .slogan-banner {
+      position: relative;
+      z-index: 3;
+      background: linear-gradient(90deg, rgba(4, 22, 38, 0.88), rgba(6, 52, 46, 0.85), rgba(4, 22, 38, 0.88));
+      border-bottom: 1px solid rgba(52, 211, 153, 0.28);
+      backdrop-filter: blur(14px);
+      padding: 11px 20px;
+      text-align: center;
+    }
+
+    .slogan-banner-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .slogan-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-400);
+      box-shadow: 0 0 12px var(--emerald-400);
+      animation: pulseDot 2s infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.55; }
+    }
+
+    .slogan-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(0.84rem, 1.4vw, 1rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: linear-gradient(90deg, #ffffff 0%, #6ee7b7 52%, #67e8f9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Top Brand Bar */
     .top-bar {
       position: relative;
       z-index: 2;
-      max-width: 1140px;
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 22px 24px 0;
+      padding: 20px 24px 0;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -110,32 +155,26 @@
     }
 
     .brand-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.25), rgba(11, 33, 61, 0.9));
-      border: 1px solid rgba(52, 211, 153, 0.45);
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.28), rgba(10, 31, 58, 0.92));
+      border: 1px solid rgba(52, 211, 153, 0.48);
       display: grid;
       place-items: center;
-      box-shadow: 0 0 24px rgba(16, 185, 129, 0.28);
-    }
-
-    .brand-text {
-      display: flex;
-      flex-direction: column;
+      box-shadow: 0 0 26px rgba(16, 185, 129, 0.3);
     }
 
     .brand-name {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.3rem;
+      font-size: 1.32rem;
       font-weight: 700;
       letter-spacing: -0.02em;
-      background: linear-gradient(90deg, #ffffff 0%, #6ee7b7 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: #ffffff;
     }
 
     .brand-sub {
+      display: block;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.68rem;
       color: var(--emerald-300);
@@ -143,55 +182,42 @@
       text-transform: uppercase;
     }
 
-    .status-pill {
+    .release-pill {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       padding: 8px 16px;
       border-radius: 999px;
-      background: rgba(6, 24, 44, 0.78);
-      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(5, 22, 42, 0.8);
+      border: 1px solid rgba(52, 211, 153, 0.38);
       backdrop-filter: blur(12px);
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.76rem;
+      font-weight: 600;
       color: var(--emerald-300);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-    }
-
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--emerald-400);
-      box-shadow: 0 0 12px var(--emerald-400);
-      animation: pulse 1.8s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.45); opacity: 0.55; }
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
     }
 
     /* Main Container */
     .container {
       position: relative;
       z-index: 2;
-      max-width: 1140px;
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 36px 24px 64px;
+      padding: 28px 24px 68px;
     }
 
     /* Hero Glass Card */
     .hero-card {
       position: relative;
-      background: linear-gradient(145deg, rgba(10, 29, 54, 0.78) 0%, rgba(4, 24, 34, 0.82) 100%);
+      background: linear-gradient(150deg, rgba(9, 27, 52, 0.8) 0%, rgba(3, 22, 32, 0.85) 100%);
       border: 1px solid var(--glass-border);
-      border-radius: 28px;
-      padding: 48px 44px;
-      backdrop-filter: blur(18px);
+      border-radius: 30px;
+      padding: 44px 44px 46px;
+      backdrop-filter: blur(20px);
       box-shadow:
-        0 28px 70px rgba(2, 8, 20, 0.65),
-        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        0 30px 80px rgba(2, 7, 17, 0.72),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
       overflow: hidden;
     }
 
@@ -199,83 +225,102 @@
       content: "";
       position: absolute;
       top: 0;
-      left: 10%;
-      right: 10%;
-      height: 1px;
+      left: 8%;
+      right: 8%;
+      height: 1.5px;
       background: linear-gradient(90deg, transparent, var(--emerald-400), var(--cyan-300), transparent);
-      opacity: 0.85;
+      opacity: 0.9;
     }
 
+    /* Respectful Centered Welcome Header */
+    .welcome-center-header {
+      text-align: center;
+      max-width: 840px;
+      margin: 0 auto 36px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(52, 211, 153, 0.18);
+    }
+
+    .welcome-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.36);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--emerald-300);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .welcome-big-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.15rem, 4.4vw, 3.5rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      background: linear-gradient(105deg, #ffffff 10%, #a7f3d0 55%, #67e8f9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+
+    .welcome-sub-respect {
+      font-size: 1.04rem;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    /* Hero Split Grid */
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
+      grid-template-columns: 1.22fr 0.78fr;
       gap: 36px;
       align-items: center;
     }
 
-    .launch-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, rgba(16, 185, 129, 0.18), rgba(14, 116, 144, 0.22));
-      border: 1px solid rgba(52, 211, 153, 0.4);
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--emerald-300);
-      margin-bottom: 20px;
-    }
-
-    h1 {
+    .vision-headline {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(2rem, 3.8vw, 3.15rem);
-      line-height: 1.14;
+      font-size: clamp(1.55rem, 2.7vw, 2.2rem);
+      line-height: 1.22;
       font-weight: 700;
-      letter-spacing: -0.025em;
-      margin-bottom: 18px;
       color: #ffffff;
-    }
-
-    h1 .gradient-text {
-      background: linear-gradient(100deg, #34d399 0%, #6ee7b7 45%, #67e8f9 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .welcome-message {
-      font-size: 1.04rem;
-      line-height: 1.72;
-      color: var(--text-secondary);
       margin-bottom: 16px;
     }
 
-    .welcome-message strong {
-      color: #ffffff;
-      font-weight: 600;
+    .vision-headline .highlight {
+      color: var(--emerald-400);
     }
 
-    .apology-note {
-      font-size: 0.94rem;
-      line-height: 1.65;
-      color: var(--text-muted);
-      padding: 14px 18px;
-      border-left: 3px solid var(--emerald-400);
-      background: rgba(6, 28, 43, 0.55);
-      border-radius: 0 14px 14px 0;
+    .apology-card {
+      font-size: 0.96rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      padding: 18px 20px;
+      border-left: 3.5px solid var(--emerald-400);
+      background: linear-gradient(90deg, rgba(6, 36, 44, 0.65), rgba(6, 22, 42, 0.45));
+      border-radius: 0 16px 16px 0;
       margin-bottom: 28px;
     }
 
-    .apology-note span {
+    .apology-card strong {
+      color: #ffffff;
+    }
+
+    .apology-card .accent {
       color: var(--emerald-300);
       font-weight: 600;
     }
 
-    /* Luxury Sheen Light-Sweep CTA Button */
-    .cta-group {
+    /* Luxury Metallic Light-Sweep CTA Button */
+    .cta-row {
       display: flex;
       align-items: center;
-      gap: 18px;
+      gap: 16px;
       flex-wrap: wrap;
     }
 
@@ -285,57 +330,55 @@
       align-items: center;
       justify-content: center;
       gap: 12px;
-      padding: 17px 32px;
+      padding: 18px 34px;
       border-radius: 16px;
       text-decoration: none;
-      font-weight: 700;
-      font-size: 1.02rem;
+      font-weight: 800;
+      font-size: 1.03rem;
       letter-spacing: 0.01em;
-      color: #021318;
-      background: linear-gradient(125deg, #6ee7b7 0%, #10b981 48%, #059669 100%);
-      border: 1px solid rgba(255, 255, 255, 0.55);
+      color: #021418;
+      background: linear-gradient(125deg, #a7f3d0 0%, #34d399 38%, #10b981 75%, #059669 100%);
+      border: 1px solid rgba(255, 255, 255, 0.72);
       box-shadow:
-        0 14px 35px rgba(16, 185, 129, 0.42),
-        0 0 0 1px rgba(16, 185, 129, 0.35),
-        inset 0 1px 1px rgba(255, 255, 255, 0.75);
+        0 16px 38px rgba(16, 185, 129, 0.45),
+        0 0 0 1px rgba(52, 211, 153, 0.45),
+        inset 0 1px 1px rgba(255, 255, 255, 0.85);
       overflow: hidden;
       transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
-      cursor: pointer;
     }
 
-    /* Continuous & Hover Light Sweep Flash */
     .btn-luxury-beta::before {
       content: "";
       position: absolute;
-      top: -50%;
-      left: -85%;
-      width: 65%;
-      height: 200%;
+      top: -55%;
+      left: -90%;
+      width: 68%;
+      height: 210%;
       background: linear-gradient(
         115deg,
         rgba(255, 255, 255, 0) 0%,
-        rgba(255, 255, 255, 0.22) 35%,
-        rgba(255, 255, 255, 0.88) 50%,
-        rgba(255, 255, 255, 0.22) 65%,
+        rgba(255, 255, 255, 0.25) 34%,
+        rgba(255, 255, 255, 0.95) 50%,
+        rgba(255, 255, 255, 0.25) 66%,
         rgba(255, 255, 255, 0) 100%
       );
       transform: rotate(22deg);
-      animation: sheenSweep 3.4s infinite ease-in-out;
+      animation: lightSweep 3.1s infinite ease-in-out;
       pointer-events: none;
     }
 
-    @keyframes sheenSweep {
-      0% { left: -85%; }
-      45% { left: 135%; }
-      100% { left: 135%; }
+    @keyframes lightSweep {
+      0% { left: -90%; }
+      46% { left: 138%; }
+      100% { left: 138%; }
     }
 
     .btn-luxury-beta:hover {
-      transform: translateY(-3px) scale(1.015);
+      transform: translateY(-3px) scale(1.018);
       box-shadow:
-        0 20px 44px rgba(16, 185, 129, 0.58),
-        0 0 24px rgba(110, 231, 183, 0.5),
-        inset 0 1px 2px rgba(255, 255, 255, 0.9);
+        0 22px 48px rgba(16, 185, 129, 0.62),
+        0 0 28px rgba(110, 231, 183, 0.55),
+        inset 0 1px 2px rgba(255, 255, 255, 0.95);
     }
 
     .btn-luxury-beta svg {
@@ -343,26 +386,26 @@
     }
 
     .btn-luxury-beta:hover svg {
-      transform: translateX(4px);
+      transform: translateX(5px);
     }
 
-    .beta-url-hint {
+    .beta-link-chip {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.82rem;
       color: var(--emerald-300);
-      background: rgba(4, 20, 34, 0.7);
-      border: 1px solid rgba(52, 211, 153, 0.25);
-      padding: 10px 14px;
+      background: rgba(4, 18, 34, 0.78);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      padding: 11px 15px;
       border-radius: 12px;
     }
 
-    /* Right Side HUD Telemetry Card */
+    /* Right GeoAI Engine Telemetry HUD */
     .hud-panel {
-      background: linear-gradient(165deg, rgba(6, 22, 42, 0.88), rgba(4, 38, 36, 0.72));
-      border: 1px solid rgba(52, 211, 153, 0.28);
+      background: linear-gradient(165deg, rgba(5, 20, 40, 0.92), rgba(4, 38, 36, 0.76));
+      border: 1px solid rgba(52, 211, 153, 0.32);
       border-radius: 22px;
       padding: 24px;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09);
     }
 
     .hud-header {
@@ -372,53 +415,67 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.74rem;
       color: var(--emerald-300);
-      padding-bottom: 14px;
-      margin-bottom: 16px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      padding-bottom: 13px;
+      margin-bottom: 15px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
     }
 
     .hud-metrics {
       display: grid;
-      gap: 14px;
+      gap: 13px;
     }
 
     .metric-row {
-      background: rgba(3, 12, 24, 0.6);
-      border: 1px solid rgba(52, 211, 153, 0.18);
+      background: rgba(2, 10, 22, 0.66);
+      border: 1px solid rgba(52, 211, 153, 0.2);
       border-radius: 14px;
       padding: 13px 16px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .metric-row:hover {
+      border-color: rgba(52, 211, 153, 0.52);
+      transform: translateX(3px);
     }
 
     .metric-label {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--text-muted);
       margin-bottom: 4px;
       display: flex;
       justify-content: space-between;
+      gap: 8px;
+    }
+
+    .metric-label .tag {
+      color: var(--cyan-300);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.69rem;
     }
 
     .metric-value {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.15rem;
+      font-size: 1.06rem;
       font-weight: 700;
       color: #ffffff;
+      line-height: 1.32;
     }
 
     .metric-value span {
       color: var(--emerald-400);
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       font-weight: 600;
     }
 
     /* Interactive Spill Section */
     .spill-section {
       margin-top: 34px;
-      background: linear-gradient(155deg, rgba(8, 24, 46, 0.76), rgba(4, 21, 31, 0.82));
+      background: linear-gradient(155deg, rgba(7, 22, 44, 0.8), rgba(3, 19, 30, 0.86));
       border: 1px solid var(--glass-border);
-      border-radius: 28px;
-      padding: 36px 40px;
-      backdrop-filter: blur(16px);
-      box-shadow: 0 24px 60px rgba(2, 8, 20, 0.55);
+      border-radius: 30px;
+      padding: 38px 40px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 26px 68px rgba(2, 7, 17, 0.62);
     }
 
     .spill-header {
@@ -441,7 +498,7 @@
 
     .spill-title {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.55rem;
+      font-size: clamp(1.35rem, 2.4vw, 1.7rem);
       font-weight: 700;
       color: #ffffff;
     }
@@ -451,47 +508,47 @@
       color: var(--text-muted);
     }
 
-    /* Dynamic Feature Buttons */
+    /* Dynamic Feature Buttons Grid */
     .feature-buttons {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
 
     .feat-btn {
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      padding: 11px 18px;
+      padding: 11px 17px;
       border-radius: 14px;
       border: 1px solid rgba(52, 211, 153, 0.24);
-      background: rgba(6, 20, 38, 0.75);
+      background: rgba(5, 18, 36, 0.8);
       color: var(--text-secondary);
       font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.88rem;
+      font-size: 0.87rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.24s ease;
     }
 
     .feat-btn:hover {
-      border-color: rgba(52, 211, 153, 0.6);
+      border-color: rgba(52, 211, 153, 0.65);
       color: #ffffff;
-      background: rgba(11, 38, 56, 0.9);
+      background: rgba(10, 36, 54, 0.94);
       transform: translateY(-2px);
     }
 
     .feat-btn.active {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.28), rgba(14, 116, 144, 0.36));
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.3), rgba(14, 116, 144, 0.38));
       border-color: var(--emerald-400);
       color: #ffffff;
-      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.25);
+      box-shadow: 0 8px 26px rgba(16, 185, 129, 0.28);
     }
 
     .feat-btn .num {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       padding: 2px 7px;
       border-radius: 6px;
       background: rgba(52, 211, 153, 0.16);
@@ -500,26 +557,43 @@
 
     .feat-btn.active .num {
       background: var(--emerald-400);
-      color: #031318;
+      color: #021418;
       font-weight: 700;
     }
 
-    /* Dynamic Detail Display Box */
+    .feat-btn .ver-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: rgba(103, 232, 249, 0.14);
+      color: var(--cyan-300);
+    }
+
+    /* Dynamic Detail Display Stage */
     .feature-stage {
-      background: rgba(3, 12, 24, 0.72);
-      border: 1px solid rgba(52, 211, 153, 0.24);
-      border-radius: 20px;
-      padding: 28px;
+      background: rgba(2, 10, 22, 0.78);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      border-radius: 22px;
+      padding: 30px;
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 24px;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 26px;
       align-items: center;
-      transition: opacity 0.22s ease, transform 0.22s ease;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
     .feature-stage.updating {
-      opacity: 0.35;
-      transform: translateY(4px);
+      opacity: 0.32;
+      transform: translateY(5px);
+    }
+
+    .stage-top-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
     }
 
     .stage-badge {
@@ -527,16 +601,26 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.74rem;
       color: var(--emerald-300);
-      background: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(52, 211, 153, 0.3);
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.34);
       padding: 4px 11px;
       border-radius: 8px;
-      margin-bottom: 12px;
+    }
+
+    .stage-version {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--cyan-300);
+      background: rgba(14, 116, 144, 0.24);
+      border: 1px solid rgba(103, 232, 249, 0.3);
+      padding: 4px 10px;
+      border-radius: 8px;
     }
 
     .stage-title {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.35rem;
+      font-size: 1.4rem;
       font-weight: 700;
       color: #ffffff;
       margin-bottom: 10px;
@@ -544,9 +628,40 @@
 
     .stage-desc {
       font-size: 0.96rem;
-      line-height: 1.68;
+      line-height: 1.7;
       color: var(--text-secondary);
       margin-bottom: 16px;
+    }
+
+    /* Optional Live Mini Visual Matrix inside Stage */
+    .stage-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .highlight-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: rgba(7, 25, 45, 0.85);
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .highlight-chip .dot-ok {
+      color: var(--emerald-400);
+      font-weight: 700;
+    }
+
+    .highlight-chip .dot-no {
+      color: #fb7185;
+      font-weight: 700;
     }
 
     .stage-tags {
@@ -557,29 +672,29 @@
 
     .stage-tag {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       color: var(--cyan-300);
       background: rgba(14, 116, 144, 0.22);
-      border: 1px solid rgba(103, 232, 249, 0.25);
+      border: 1px solid rgba(103, 232, 249, 0.26);
       padding: 5px 10px;
       border-radius: 8px;
     }
 
     .comparison-box {
       display: grid;
-      gap: 12px;
+      gap: 13px;
     }
 
     .comp-item {
-      padding: 14px 16px;
-      border-radius: 14px;
-      font-size: 0.88rem;
-      line-height: 1.55;
+      padding: 15px 17px;
+      border-radius: 15px;
+      font-size: 0.89rem;
+      line-height: 1.58;
     }
 
     .comp-old {
-      background: rgba(30, 41, 59, 0.55);
-      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(30, 41, 59, 0.58);
+      border: 1px solid rgba(148, 163, 184, 0.22);
       color: var(--text-muted);
     }
 
@@ -588,13 +703,13 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.72rem;
       color: #fda4af;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
       text-transform: uppercase;
     }
 
     .comp-new {
-      background: linear-gradient(135deg, rgba(6, 78, 59, 0.45), rgba(11, 38, 61, 0.65));
-      border: 1px solid rgba(52, 211, 153, 0.4);
+      background: linear-gradient(135deg, rgba(6, 78, 59, 0.48), rgba(10, 36, 60, 0.68));
+      border: 1px solid rgba(52, 211, 153, 0.44);
       color: #ecfdf5;
     }
 
@@ -603,7 +718,7 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.72rem;
       color: var(--emerald-300);
-      margin-bottom: 4px;
+      margin-bottom: 5px;
       text-transform: uppercase;
     }
 
@@ -611,29 +726,29 @@
     footer {
       position: relative;
       z-index: 2;
-      max-width: 1140px;
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 0 24px 36px;
+      padding: 0 24px 38px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      font-size: 0.82rem;
+      font-size: 0.83rem;
       color: var(--text-muted);
     }
 
     footer a {
       color: var(--emerald-300);
       text-decoration: none;
+      font-weight: 600;
     }
 
     footer a:hover {
       text-decoration: underline;
     }
 
-    /* Responsive */
-    @media (max-width: 900px) {
+    @media (max-width: 920px) {
       .hero-grid,
       .feature-stage {
         grid-template-columns: 1fr;
@@ -647,96 +762,105 @@
   </style>
 </head>
 <body>
-  <!-- Animated DEM Topographic & Property Wireframe Canvas -->
+  <!-- Full-Engine Animated DEM Topographic & Isometric Property Canvas -->
   <canvas id="geo-canvas"></canvas>
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-orb orb-emerald"></div>
+  <div class="ambient-orb orb-navy"></div>
 
-  <!-- Top Navigation / Telemetry Header -->
+  <!-- Official Slogan Top Banner -->
+  <div class="slogan-banner">
+    <div class="slogan-banner-inner">
+      <span class="slogan-dot"></span>
+      <span class="slogan-text">HuniScope AI : Property GeoAI for Smarter Decisions</span>
+    </div>
+  </div>
+
+  <!-- Top Brand & Release Schedule Header -->
   <header class="top-bar">
     <a href="https://beta.huniscope.id" class="brand">
       <div class="brand-icon" aria-hidden="true">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-          <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" stroke="#34d399" stroke-width="1.8" fill="rgba(16,185,129,0.14)"/>
-          <path d="M8 13.5L12 10L16 13.5V17H8V13.5Z" stroke="#67e8f9" stroke-width="1.6" stroke-linejoin="round"/>
+          <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" stroke="#34d399" stroke-width="1.8" fill="rgba(16,185,129,0.16)"/>
+          <path d="M8 13.5L12 10L16 13.5V17H8V13.5Z" stroke="#67e8f9" stroke-width="1.7" stroke-linejoin="round"/>
         </svg>
       </div>
-      <div class="brand-text">
+      <div>
         <span class="brand-name">HuniScope AI</span>
-        <span class="brand-sub">Property GeoAI Intelligence</span>
+        <span class="brand-sub">Spatial & Atmospheric Intelligence</span>
       </div>
     </a>
 
-    <div class="status-pill">
-      <span class="pulse-dot"></span>
-      <span>STAGE 1 LAUNCH: KUARTAL 1 2027</span>
+    <div class="release-pill">
+      <span class="slogan-dot"></span>
+      <span>STAGE 1 LAUNCH · KUARTAL 1 2027</span>
     </div>
   </header>
 
   <!-- Main Content -->
   <main class="container">
     <section class="hero-card">
+      <!-- Centered Respectful Welcome Greeting -->
+      <div class="welcome-center-header">
+        <div class="welcome-eyebrow">✦ Official Portal · huniscope.id</div>
+        <h1 class="welcome-big-title">Selamat Datang di HuniScope AI</h1>
+        <p class="welcome-sub-respect">
+          Suatu kehormatan menyambut Anda di ekosistem <strong>Property GeoAI for Smarter Decisions</strong> — tempat evaluasi hunian, lahan, dan investasi properti bertransformasi dari sekadar <em>"katanya"</em> menjadi <em>"nyatanya"</em> berbasis bukti ilmiah.
+        </p>
+      </div>
+
       <div class="hero-grid">
         <div>
-          <div class="launch-tag">
-            ✦ Selamat Datang di Ekosistem Masa Depan Properti Indonesia
+          <h2 class="vision-headline">
+            Arsitektur Utama Sedang Disempurnakan Menuju <span class="highlight">Stage 1 — Kuartal 1 2027</span>.
+          </h2>
+
+          <div class="apology-card">
+            <strong>Mohon maaf sebesar-besarnya</strong> apabila halaman utama ini masih dalam tahap pengembangan dan penyelarasan data nasional. Sembari menantikan peluncuran resmi <span class="accent">HuniScope Stage 1 pada Kuartal 1 2027</span>, Anda sudah dapat menguji langsung kecerdasan WebGIS, analisis risiko bencana, dan simulasi properti kami melalui <span class="accent">Versi Beta Operasional</span> pada tautan di bawah ini.
           </div>
 
-          <h1>
-            Dari <span class="gradient-text">"Katanya"</span> Menjadi <span class="gradient-text">"Nyatanya"</span> Berbasis Sains Geospasial & AI.
-          </h1>
-
-          <p class="welcome-message">
-            Terima kasih telah berkunjung ke <strong>huniscope.id</strong>. Kami sedang merampungkan arsitektur penuh platform <em>GeoAI-Powered Housing Intelligence & Marketplace</em> yang akan resmi meluncur pada <strong>Stage 1 — Kuartal 1 2027</strong>.
-          </p>
-
-          <div class="apology-note">
-            <span>Mohon maaf atas ketidaknyamanan sementara:</span> Halaman utama ini masih dalam tahap pengembangan akhir. Namun, Anda sudah dapat menjelajahi kecerdasan peta WebGIS, skor 4 Pilar, dan simulasi properti operasional kami secara langsung melalui <span>HuniScope Versi Beta</span> di bawah ini.
-          </div>
-
-          <div class="cta-group">
+          <div class="cta-row">
             <a href="https://beta.huniscope.id" class="btn-luxury-beta">
-              <span>Jelajahi Versi Beta Operasional</span>
+              <span>Masuk ke HuniScope Versi Beta</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </a>
-            <div class="beta-url-hint">↗ beta.huniscope.id</div>
+            <div class="beta-link-chip">↗ https://beta.huniscope.id</div>
           </div>
         </div>
 
-        <!-- Right Telemetry Panel -->
-        <aside class="hud-panel" aria-label="Ringkasan Arsitektur GeoAI">
+        <!-- GeoAI Engine Telemetry Panel -->
+        <aside class="hud-panel" aria-label="GeoAI Engine Telemetry">
           <div class="hud-header">
             <span>GEOAI ENGINE TELEMETRY</span>
-            <span style="color:#67e8f9;">ACTIVE BETA</span>
+            <span style="color:#67e8f9;">● BETA LIVE</span>
           </div>
           <div class="hud-metrics">
             <div class="metric-row">
               <div class="metric-label">
-                <span>Arsitektur Analisis</span>
-                <span>100% Ilmiah</span>
+                <span>Pemodelan Multi-Bencana</span>
+                <span class="tag">HISTORIS + AI SATELIT</span>
               </div>
-              <div class="metric-value">4 Pilar & 11 Modul <span>Spasial</span></div>
+              <div class="metric-value">Resolusi 100 Meter <span>· Model Risiko Potensi 7 Bencana</span></div>
             </div>
             <div class="metric-row">
               <div class="metric-label">
-                <span>Sistem Privasi & Grid</span>
-                <span>Resolusi ~100m</span>
+                <span>Arsitektur Geospasial Inti</span>
+                <span class="tag">SCIENTIFIC FUSION</span>
               </div>
-              <div class="metric-value">Blur Hexagon H3 <span>Anti-Bypass</span></div>
+              <div class="metric-value">4 Pilar & 11 Modul Spasial <span>Terintegrasi</span></div>
             </div>
             <div class="metric-row">
               <div class="metric-label">
-                <span>Proyeksi Iklim & Valuasi</span>
-                <span>CA-ANN & CMIP6</span>
+                <span>AI Future Land Price</span>
+                <span class="tag">CA-ANN & CMIP6</span>
               </div>
-              <div class="metric-value">Simulasi 2030 – 2100 <span>Rp/m²</span></div>
+              <div class="metric-value">Proyeksi Valuasi 2030 – 2100 <span>(Rp/m²)</span></div>
             </div>
             <div class="metric-row">
               <div class="metric-label">
-                <span>Jadwal Rilis Komersial</span>
-                <span>Stage 1</span>
+                <span>Jadwal Rilis Resmi</span>
+                <span class="tag">ROADMAP STAGE 1</span>
               </div>
               <div class="metric-value">Kuartal 1 2027 <span>(Q1 2027)</span></div>
             </div>
@@ -745,59 +869,76 @@
       </div>
     </section>
 
-    <!-- Interactive Spill Section -->
-    <section class="spill-section" aria-label="Keunggulan HuniScope AI">
+    <!-- Dynamic Feature Showcase ("Spill Kecanggihan") -->
+    <section class="spill-section" aria-label="Kecanggihan Teknologi HuniScope AI">
       <div class="spill-header">
         <div>
           <div class="spill-eyebrow">// Spill Kecanggihan Teknologi</div>
           <h2 class="spill-title">Apa yang Membuat HuniScope Berbeda dari Marketplace Biasa?</h2>
         </div>
-        <div class="spill-hint">Klik tombol di bawah untuk membedah setiap inovasi ↓</div>
+        <div class="spill-hint">Klik setiap tombol inovasi di bawah untuk membedah keunggulannya ↓</div>
       </div>
 
       <div class="feature-buttons" id="feature-buttons">
         <button type="button" class="feat-btn active" data-index="0">
-          <span class="num">01</span> 4 Pilar & 11 Modul GeoAI
+          <span class="num">01</span> 7 Risiko Bencana & Tata Ruang <span class="ver-pill">PILAR 1</span>
         </button>
         <button type="button" class="feat-btn" data-index="1">
-          <span class="num">02</span> Blur Hexagon H3
+          <span class="num">02</span> AI Future Land Price (2100) <span class="ver-pill">PILAR 4</span>
         </button>
         <button type="button" class="feat-btn" data-index="2">
-          <span class="num">03</span> 7 Risiko Bencana & Iklim 2100
+          <span class="num">03</span> Property Comparator <span class="ver-pill">FAIR CHECK</span>
         </button>
         <button type="button" class="feat-btn" data-index="3">
-          <span class="num">04</span> AI Market Price & Price Analyzer
+          <span class="num">04</span> Huniscope Explorer WebGIS <span class="ver-pill">2 MODE</span>
         </button>
         <button type="button" class="feat-btn" data-index="4">
-          <span class="num">05</span> Huniscope Routing 3 Moda
+          <span class="num">05</span> Huniscope AI Agent <span class="ver-pill">V3.0</span>
         </button>
         <button type="button" class="feat-btn" data-index="5">
-          <span class="num">06</span> Algorithmic Integrity & KPR BTN
+          <span class="num">06</span> Huniscope Fingerprint <span class="ver-pill">11 MODUL</span>
+        </button>
+        <button type="button" class="feat-btn" data-index="6">
+          <span class="num">07</span> AI Market Price & Price Analyzer <span class="ver-pill">VALUASI</span>
+        </button>
+        <button type="button" class="feat-btn" data-index="7">
+          <span class="num">08</span> Huniscope Routing 3 Moda <span class="ver-pill">MOBILITAS</span>
+        </button>
+        <button type="button" class="feat-btn" data-index="8">
+          <span class="num">09</span> Algorithmic Integrity & KPR BTN <span class="ver-pill">TRUST</span>
         </button>
       </div>
 
       <div class="feature-stage" id="feature-stage">
         <div>
-          <span class="stage-badge" id="stage-badge">PILAR 1–4 · CORE GEOAI ENGINE</span>
-          <h3 class="stage-title" id="stage-title">Fusi 11 Modul Spasial & Penginderaan Jauh Satelit</h3>
+          <div class="stage-top-meta">
+            <span class="stage-badge" id="stage-badge">PILAR 1 · MULTI-HAZARD & LEGALITY ENGINE</span>
+            <span class="stage-version" id="stage-version">RESOLUSI 100M · AI SATELIT</span>
+          </div>
+          <h3 class="stage-title" id="stage-title">Pemodelan Risiko 7 Jenis Bencana (100m) & Gerbang Tata Ruang</h3>
           <p class="stage-desc" id="stage-desc">
-            Bukan sekadar direktori foto bangunan. HuniScope mengolah citra satelit multitemporal (Sentinel-2, Sentinel-5P), topografi DEM, kualitas air bersih, kenyamanan mikro-iklim, hingga kapasitas fasilitas publik menjadi profil objektif <strong>Huniscope Fingerprint</strong> dalam hitungan detik.
+            Menggunakan model Machine Learning klasifikasi probabilitas beresolusi 100 meter berbasis data historis dan citra satelit untuk memetakan kerentanan <strong>7 ancaman bencana sekaligus</strong>: gempa bumi, banjir, banjir bandang, tanah longsor, erupsi gunung api, likuifaksi, dan angin kencang—dilengkapi validasi tata ruang RDTR/RTRW, Lahan Sawah Dilindungi (LSD), kawasan konservasi, serta sempadan rel & SUTET.
           </p>
+          <div class="stage-highlights" id="stage-highlights">
+            <div class="highlight-chip"><span class="dot-ok">◈</span> Gempa, Banjir & Banjir Bandang</div>
+            <div class="highlight-chip"><span class="dot-ok">◈</span> Longsor, Erupsi & Likuifaksi</div>
+            <div class="highlight-chip"><span class="dot-ok">◈</span> Angin Kencang & RDTR/LSD</div>
+          </div>
           <div class="stage-tags" id="stage-tags">
-            <span class="stage-tag">Sentinel-5P Air Quality</span>
-            <span class="stage-tag">Micro-Climate Comfort</span>
-            <span class="stage-tag">Spatial KDE Accessibility</span>
+            <span class="stage-tag">100m Spatial Resolution</span>
+            <span class="stage-tag">7-Hazard ML Classifier</span>
+            <span class="stage-tag">RDTR / LSD Compliance</span>
           </div>
         </div>
 
         <div class="comparison-box">
           <div class="comp-item comp-old">
             <strong>Marketplace Konvensional ("Katanya")</strong>
-            <span id="comp-old-text">Hanya mengandalkan teks klaim penjual seperti "bebas banjir", "udara sejuk", atau "selangkah ke stasiun" tanpa bukti data lingkungan.</span>
+            <span id="comp-old-text">Hanya mengandalkan klaim teks penjual seperti "bebas banjir" atau "aman" tanpa validasi geologi, hidrologi, maupun zonasi tata ruang pemerintah.</span>
           </div>
           <div class="comp-item comp-new">
             <strong>HuniScope AI ("Nyatanya")</strong>
-            <span id="comp-new-text">Menyajikan rapor ilmiah terukur dari puluhan lapisan geodatabase untuk membandingkan 2–3 kandidat properti secara berdampingan.</span>
+            <span id="comp-new-text">Menampilkan skor kerentanan 7 bencana berbasis model AI satelit resolusi 100m serta status kepatuhan lahan sebelum pembeli atau bank mengambil keputusan.</span>
           </div>
         </div>
       </div>
@@ -806,69 +947,149 @@
 
   <footer>
     <div>© 2026–2027 <strong>HuniScope AI</strong> · Property GeoAI for Smarter Decisions.</div>
-    <div>Prototipe Aktif: <a href="https://beta.huniscope.id">https://beta.huniscope.id</a></div>
+    <div>Akses Prototipe Operasional: <a href="https://beta.huniscope.id">https://beta.huniscope.id</a></div>
   </footer>
 
   <script>
     // =========================================================================
-    // 1. INTERACTIVE "SPILL KEUNGGULAN" DATA & CONTROLLER
+    // 1. SUPER-POWER INTERACTIVE SHOWCASE DATA & CONTROLLER
     // =========================================================================
-    const features = [
+    const innovations = [
       {
-        badge: "PILAR 1–4 · CORE GEOAI ENGINE",
-        title: "Fusi 11 Modul Spasial & Penginderaan Jauh Satelit",
-        desc: "Bukan sekadar direktori foto bangunan. HuniScope mengolah citra satelit multitemporal (Sentinel-2, Sentinel-5P), topografi DEM, kualitas air bersih, kenyamanan mikro-iklim, hingga kapasitas fasilitas publik menjadi profil objektif Huniscope Fingerprint dalam hitungan detik.",
-        tags: ["Sentinel-5P Air Quality", "Micro-Climate Comfort", "Spatial KDE Accessibility"],
-        oldText: "Hanya mengandalkan teks klaim penjual seperti 'bebas banjir', 'udara sejuk', atau 'selangkah ke stasiun' tanpa bukti data lingkungan.",
-        newText: "Menyajikan rapor ilmiah terukur dari puluhan lapisan geodatabase untuk membandingkan 2–3 kandidat properti secara berdampingan."
+        badge: "PILAR 1 · MULTI-HAZARD & LEGALITY ENGINE",
+        version: "RESOLUSI 100M · AI SATELIT",
+        title: "Pemodelan Risiko 7 Jenis Bencana (100m) & Gerbang Tata Ruang",
+        desc: "Menggunakan model Machine Learning klasifikasi probabilitas beresolusi 100 meter berbasis data historis dan citra satelit untuk memetakan kerentanan 7 ancaman bencana sekaligus: gempa bumi, banjir, banjir bandang, tanah longsor, erupsi gunung api, likuifaksi, dan angin kencang—dilengkapi validasi tata ruang RDTR/RTRW, Lahan Sawah Dilindungi (LSD), kawasan konservasi, serta sempadan rel & SUTET.",
+        highlights: [
+          { type: "ok", text: "Gempa, Banjir & Banjir Bandang" },
+          { type: "ok", text: "Longsor, Erupsi & Likuifaksi" },
+          { type: "ok", text: "Angin Kencang & RDTR/LSD" }
+        ],
+        tags: ["100m Spatial Resolution", "7-Hazard ML Classifier", "RDTR / LSD Compliance"],
+        oldText: "Hanya mengandalkan klaim teks penjual seperti 'bebas banjir' atau 'aman' tanpa validasi geologi, hidrologi, maupun zonasi tata ruang pemerintah.",
+        newText: "Menampilkan skor kerentanan 7 bencana berbasis model AI satelit resolusi 100m serta status kepatuhan lahan sebelum pembeli atau bank mengambil keputusan."
       },
       {
-        badge: "PRIVACY-PRESERVING SPATIAL INDEX",
-        title: "Perlindungan Privasi Lokasi dengan Blur Hexagon H3",
-        desc: "Memecahkan dilema klasik marketplace properti: titik koordinat persis rumah atau kos dikunci di dalam sel grid heksagonal Uber H3 (~100m) untuk mencegah transaksi bypass di luar platform, namun tetap memberikan akurasi lingkungan 100% presisi bagi pembeli.",
-        tags: ["Uber H3 Hexagonal Grid", "Zero Coordinate Leak", "100% Environmental Precision"],
-        oldText: "Pin peta disamarkan secara acak sehingga calon pembeli gagal mengukur kondisi lingkungan dan jarak tempuh sebenarnya.",
-        newText: "Alamat persis pemilik aman terlindungi di dalam poligon heksagon H3 tanpa mengurangi keakuratan skor bencana maupun aksesibilitas."
+        badge: "HUNISCOPE PRICE INTELLIGENCE · PILAR 4",
+        version: "PROYEKSI 2030 – 2100",
+        title: "AI Future Land Price: Mesin Waktu Valuasi & Risiko Iklim 2100",
+        desc: "Kekayaan analitik Pilar 4 (Modul 11) yang memadukan simulasi ekspansi tutupan lahan (CA-ANN), dinamika kepadatan urban 500m–2km, proyeksi bahaya hidrometeorologi ekstrem CMIP6 (Rx5day), dan Spatial Hedonic ML Regression untuk memetakan arah pertumbuhan kawasan, estimasi harga tanah (Rp/m²), serta Climate-Adjusted Investment Score (0–100) dari tahun 2030 hingga 2100.",
+        highlights: [
+          { type: "ok", text: "CA-ANN Urban Expansion (2030–2100)" },
+          { type: "ok", text: "CMIP6 Climate Hazard Coupling" },
+          { type: "ok", text: "Climate-Adjusted Score (0–100)" }
+        ],
+        tags: ["Spatial Hedonic ML", "8 Time-Series Layers", "Future Rp/m² Valuation"],
+        oldText: "Investasi lahan hanya mengandalkan spekulasi brosur tanpa memperhitungkan arah ekspansi kota maupun penyusutan nilai akibat risiko iklim masa depan.",
+        newText: "Pengembang, investor, dan perbankan dapat meninjau lintasan apresiasi nilai tanah dan diskon risiko iklim jangka panjang hingga tahun 2100."
       },
       {
-        badge: "MULTI-HAZARD ML & CLIMATE 2100",
-        title: "Deteksi 7 Kerentanan Bencana & Proyeksi Valuasi Tahun 2100",
-        desc: "Mengevaluasi probabilitas 7 ancaman bencana (gempa, banjir, banjir bandang, longsor, erupsi gunung api, likuifaksi, angin kencang) sekaligus simulasi ekspansi urban (CA-ANN) dan bahaya iklim ekstrem (CMIP6) hingga tahun 2100 bagi pengembang dan investor lahan.",
-        tags: ["7 Multi-Hazard Models", "CA-ANN Urban Growth", "CMIP6 Climate-Adjusted Score"],
-        oldText: "Pembeli dan developer baru menyadari risiko banjir, likuifaksi, atau penyusutan nilai kawasan bertahun-tahun setelah akad.",
-        newText: "Proyeksi nilai tanah (Rp/m²) dan risiko hidrometeorologi terpetakan dari tahun 2030 hingga 2100 sebelum keputusan akuisisi dibuat."
+        badge: "STANDARDIZED ASSET AUDIT",
+        version: "APPLE-TO-APPLE BENCHMARK",
+        title: "Property Comparator: Pembakuan Fasilitas Adil (Ada vs. Tidak Ada)",
+        desc: "HuniScope membakukan seluruh daftar fasilitas bangunan, utilitas, dan atribut lingkungan ke dalam matriks komparasi yang adil dan seragam. Calon pembeli maupun penyewa dapat melihat secara transparan dan berdampingan fasilitas apa saja yang BENAR-BENAR ADA dan TIDAK ADA di setiap kandidat properti tujuan tanpa tertipu bahasa promosi.",
+        highlights: [
+          { type: "ok", text: "✓ Tersedia & Terverifikasi" },
+          { type: "no", text: "✕ Tidak Tersedia (Transparan)" },
+          { type: "ok", text: "Matriks Komparasi Setara 2–3 Aset" }
+        ],
+        tags: ["Standardized Spec Matrix", "Zero Hidden Drawbacks", "Side-by-Side Trade-Offs"],
+        oldText: "Penjual hanya menonjolkan kelebihan dan menyembunyikan fasilitas yang tidak ada dengan deskripsi teks yang tidak seragam antar iklan.",
+        newText: "Setiap kandidat properti diuji pada tolok ukur fasilitas yang sama—terlihat tegas mana yang ada dan tidak ada sehingga perbandingan berlangsung 100% adil."
+      },
+      {
+        badge: "INTERACTIVE WEBGIS · PILAR 1–4",
+        version: "DUAL-SEGMENT ENGINE",
+        title: "Huniscope Explorer: Jelajah Interaktif Wilayah Aman Bencana",
+        desc: "Peta WebGIS interaktif dengan 2 mode cerdas: Versi Pembeli menampilkan jelajah wilayah aman bencana (Pilar 1–3) dan perbandingan kompromi 2–3 aset berdampingan; Versi Developer & Pemilik Aset membuka lapisan penuh Pilar 1–4 hingga tahun 2100 dilengkapi fitur Cetak Otomatis seluruh layer parameter peta untuk studi kelayakan dan brosur pemasaran resmi.",
+        highlights: [
+          { type: "ok", text: "Mode Pembeli: Eksplorasi Pilar 1–3" },
+          { type: "ok", text: "Mode Developer: Full Pilar 1–4 (2100)" },
+          { type: "ok", text: "Auto-Print Peta Parameter Resmi" }
+        ],
+        tags: ["WebGIS Interactive", "Auto-Print Sales Kit", "Multi-Layer Overlay"],
+        oldText: "Peta GIS konvensional rumit dioperasikan orang awam, sedangkan peta portal properti biasa hanya menampilkan pin lokasi tanpa konteks lapisan lingkungan.",
+        newText: "Jelajah peta spasial sekelas perangkat GIS profesional langsung di browser, lengkap dengan ekspor peta parameter siap cetak bagi pengembang."
+      },
+      {
+        badge: "PERSONALIZED ASSETS CONSULTANT",
+        version: "AGENTIC AI · V3.0",
+        title: "Huniscope AI Agent: Konsultan Properti Adaptif Berbasis Persona",
+        desc: "Bukan sistem pembobotan satu rumus kaku untuk semua orang. Huniscope AI Agent terhubung langsung ke geodatabase spasial untuk secara otomatis mengaktifkan, menonaktifkan, dan menyesuaikan bobot 11 modul sesuai 4 persona utama: pencari kos harian/bulanan, keluarga pencari rumah, pelaku usaha ruko, serta investor lahan & developer.",
+        highlights: [
+          { type: "ok", text: "Persona Pencari Kos & Komuter" },
+          { type: "ok", text: "Persona Keluarga & Pelaku Ruko" },
+          { type: "ok", text: "Persona Investor Lahan & Developer" }
+        ],
+        tags: ["Dynamic Module Weighting", "Grounded Geodatabase AI", "4 Buyer Personas"],
+        oldText: "Rekomendasi portal properti hanya mengurutkan iklan berdasarkan harga atau lokasi terdekat tanpa memahami prioritas hidup pengguna.",
+        newText: "Konsultan AI menyesuaikan parameter penilaian secara kontekstual dan menjelaskan kompromi (trade-offs) tiap lokasi berdasarkan data ilmiah."
+      },
+      {
+        badge: "REMOTE SENSING & SPATIAL FUSION",
+        version: "4 PILAR · 11 MODUL",
+        title: "Huniscope Fingerprint: Rapor Lingkungan & Satelit dalam Sekejap",
+        desc: "Menerjemahkan puluhan lapisan citra satelit multitemporal (Sentinel-2 vegetasi, Sentinel-5P polusi udara NO₂, SO₂, CO, aerosol), kualitas air bersih & bebas intrusi air laut, kenyamanan mikro-iklim (suhu termal, UV, hari hujan), hingga kepadatan fasilitas publik KDE menjadi satu ringkasan identitas spasial makro-mikro yang mudah dibaca siapa saja.",
+        highlights: [
+          { type: "ok", text: "Kualitas Udara Satelit Sentinel-5P" },
+          { type: "ok", text: "Kualitas Air & Bebas Intrusi Laut" },
+          { type: "ok", text: "Mikro-Iklim & Akses Fasilitas KDE" }
+        ],
+        tags: ["Sentinel-2 & 5P", "Micro-Climate Index", "Macro-Micro Profile"],
+        oldText: "Calon penghuni baru merasakan panas ekstrem, polusi udara, atau krisis air bersih setelah terlanjur membeli atau menyewa hunian.",
+        newText: "Seluruh indikator kesehatan lingkungan, mikro-iklim, dan daya dukung fasilitas sekitar terangkum jujur dalam satu kartu Huniscope Fingerprint."
       },
       {
         badge: "HUNISCOPE PRICE INTELLIGENCE",
-        title: "AI Market Price & Peta Dominansi Harga Kecamatan",
-        desc: "Melalui Price Analyzer, pengguna melihat peta 3 kelas harga dominan (Murah, Sedang, Mahal) di tiap kecamatan, sementara algoritma Spatial Hedonic ML menghitung persentase kewajaran harga penawaran terhadap harga pasar normal agar pembeli terhindar dari overpricing.",
-        tags: ["Spatial Hedonic ML", "3-Tier District Price Map", "Fair Value Detection"],
-        oldText: "Harga yang tampil murni angka mentah penjual tanpa pembanding spasial wilayah sehingga pembeli rawan membeli kemahalan.",
-        newText: "Transparansi selisih persentase harga wajar pasar berbasis geodatabase properti dan karakteristik lingkungan sekitar."
+        version: "MARKET & DISTRICT ANALYTICS",
+        title: "AI Market Price & Price Analyzer: Deteksi Kewajaran Harga Pasar",
+        desc: "Price Analyzer memetakan dominansi 3 kelas harga (Murah, Sedang, Mahal) di setiap kecamatan agar pembeli memahami peta daya beli wilayah. Sementara AI Market Price menghitung persentase selisih harga penawaran penjual terhadap nilai wajar pasar—dan secara eksklusif membuka hak penawaran negosiasi harga bagi pembeli yang memilih jalur kredit Bank BTN.",
+        highlights: [
+          { type: "ok", text: "Peta 3 Kelas Harga Kecamatan" },
+          { type: "ok", text: "Deteksi Persentase Overpricing" },
+          { type: "ok", text: "Hak Nego Eksklusif Jalur KPR BTN" }
+        ],
+        tags: ["District Price Dominance", "Fair Value Benchmark", "BTN Credit Negotiation"],
+        oldText: "Harga properti murni ditentukan sepihak oleh penjual tanpa tolok ukur wajar berbasis kualitas lingkungan sekitar.",
+        newText: "Pembeli langsung tahu apakah harga aset wajar atau kemahalan, lengkap dengan fitur penawaran harga tervalidasi AI untuk pembiayaan kredit."
       },
       {
         badge: "INTERACTIVE MOBILITY ENGINE",
+        version: "REAL ROAD NETWORK",
         title: "Huniscope Routing: Simulasi Jarak & Waktu Tempuh 3 Moda",
-        desc: "Calon pembeli maupun pencari kos cukup memasukkan titik tujuan rutin seperti kampus, stasiun, atau kantor. Sistem langsung menghitung estimasi jarak dan waktu tempuh riil melalui jaringan jalan asli menggunakan Mobil, Motor, maupun Jalan Kaki dari area zona H3.",
-        tags: ["Real Road Network", "Motor · Mobil · Jalan Kaki", "Smart Quota System"],
-        oldText: "Hanya menampilkan daftar 'Tempat Terdekat' berdasarkan jarak garis lurus statis yang sering menipu kondisi lalu lintas nyata.",
-        newText: "Simulasi waktu tempuh multi-moda secara langsung di halaman properti tanpa membocorkan alamat persis penjual."
+        desc: "Calon pembeli rumah maupun pencari kos cukup memasukkan titik tujuan rutin seperti kampus, stasiun, atau kantor. Sistem langsung menghitung estimasi jarak dan waktu tempuh nyata melalui jaringan jalan asli menggunakan Mobil, Motor, maupun Jalan Kaki langsung dari panel deskripsi properti.",
+        highlights: [
+          { type: "ok", text: "Estimasi Waktu Tempuh Mobil" },
+          { type: "ok", text: "Estimasi Waktu Tempuh Motor" },
+          { type: "ok", text: "Estimasi Jarak & Jalan Kaki" }
+        ],
+        tags: ["Google Routes Engine", "3 Transport Modes", "Commute Time Reality"],
+        oldText: "Hanya menampilkan daftar 'Tempat Terdekat' berdasarkan jarak garis lurus ditarik penggaris yang tidak mencerminkan rute jalan raya.",
+        newText: "Pengguna langsung menguji durasi perjalanan harian ke tujuan spesifiknya dengan 3 pilihan moda transportasi sebelum survei lokasi."
       },
       {
-        badge: "ALGORITHMIC INTEGRITY & FINANCING",
-        title: "Skor Independen Anti-Manipulasi, Escrow & Ekosistem KPR BTN",
-        desc: "Seluruh skor bencana, tata ruang (RDTR/LSD), dan kewajaran harga dihasilkan murni oleh algoritma ilmiah—tidak dapat dibeli atau dinaikkan oleh iklan berbayar. Sistem juga menyiapkan jalur negosiasi harga eksklusif KPR Bank BTN serta rekening penjamin Huniscope Escrow.",
-        tags: ["Zero Paid-Score Bias", "KPR-Support Bank BTN", "Huniscope Escrow & Care"],
-        oldText: "Listing berbayar selalu tampil paling unggul meski berada di zona rawan bencana atau melanggar peruntukan tata ruang.",
-        newText: "Independensi skor mutlak menjaga kepercayaan pembeli, investor, hingga proses underwriting agunan kredit perbankan."
+        badge: "ALGORITHMIC INTEGRITY & ESCROW",
+        version: "ZERO-MANIPULATION GUARANTEE",
+        title: "Independensi Skor Mutlak, Huniscope Escrow & KPR-Support BTN",
+        desc: "Seluruh skor risiko bencana, kepatuhan tata ruang, kualitas lingkungan, dan kewajaran harga dihasilkan murni oleh algoritma ilmiah—tidak dapat dibeli atau dinaikkan oleh paket promosi penjual. Transaksi tunai dilindungi rekening bersama Huniscope Account & jaminan Quality Control (Huniscope Care), sementara jalur kredit terintegrasi dengan Bank BTN.",
+        highlights: [
+          { type: "ok", text: "Skor Anti-Manipulasi Iklan Berbayar" },
+          { type: "ok", text: "Huniscope Escrow & Care (QC Refund)" },
+          { type: "ok", text: "Integrasi Ekosistem KPR Bank BTN" }
+        ],
+        tags: ["Algorithmic Integrity", "Escrow Protection", "KPR-Support Bank BTN"],
+        oldText: "Listing berbayar tampil paling unggul meski rawan bencana, dan transaksi langsung tanpa penjamin membuat pembeli rawan rugi saat serah terima.",
+        newText: "Objektivitas data ilmiah dijaga mutlak dan keamanan transaksi dikawal penuh dari pengecekan lokasi hingga serah terima aset."
       }
     ];
 
     const buttons = document.querySelectorAll('.feat-btn');
     const stage = document.getElementById('feature-stage');
     const stageBadge = document.getElementById('stage-badge');
+    const stageVersion = document.getElementById('stage-version');
     const stageTitle = document.getElementById('stage-title');
     const stageDesc = document.getElementById('stage-desc');
+    const stageHighlights = document.getElementById('stage-highlights');
     const stageTags = document.getElementById('stage-tags');
     const compOldText = document.getElementById('comp-old-text');
     const compNewText = document.getElementById('comp-new-text');
@@ -876,7 +1097,7 @@
     buttons.forEach((btn) => {
       btn.addEventListener('click', () => {
         const idx = Number(btn.dataset.index);
-        const item = features[idx];
+        const item = innovations[idx];
 
         buttons.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
@@ -884,20 +1105,32 @@
         stage.classList.add('updating');
         setTimeout(() => {
           stageBadge.textContent = item.badge;
+          stageVersion.textContent = item.version;
           stageTitle.textContent = item.title;
           stageDesc.textContent = item.desc;
           compOldText.textContent = item.oldText;
           compNewText.textContent = item.newText;
+
+          stageHighlights.innerHTML = item.highlights
+            .map(
+              (h) =>
+                `<div class="highlight-chip"><span class="${
+                  h.type === 'no' ? 'dot-no' : 'dot-ok'
+                }">${h.type === 'no' ? '✕' : '◈'}</span> ${h.text}</div>`
+            )
+            .join('');
+
           stageTags.innerHTML = item.tags
             .map((t) => `<span class="stage-tag">${t}</span>`)
             .join('');
+
           stage.classList.remove('updating');
-        }, 160);
+        }, 150);
       });
     });
 
     // =========================================================================
-    // 2. ANIMATED DEM TOPOGRAPHIC CONTOUR, H3 HEXAGONS & PROPERTY WIREFRAMES
+    // 2. SUPER-POWER CANVAS: DEM TOPOGRAPHIC CONTOURS, RADAR SWEEP & 3D PROPERTY WIREFRAMES
     // =========================================================================
     const canvas = document.getElementById('geo-canvas');
     const ctx = canvas.getContext('2d');
@@ -911,7 +1144,7 @@
     window.addEventListener('resize', () => {
       width = canvas.width = window.innerWidth;
       height = canvas.height = window.innerHeight;
-      initHexNodes();
+      initArchitecturalNodes();
     });
 
     window.addEventListener('mousemove', (e) => {
@@ -919,29 +1152,30 @@
       mouseY = e.clientY;
     });
 
-    // Floating Isometric Property Buildings & H3 Hexagons
-    let hexNodes = [];
-    function initHexNodes() {
-      const count = Math.max(8, Math.floor(width / 165));
-      hexNodes = Array.from({ length: count }, (_, i) => ({
+    // Isometric Property Buildings & Elevation Markers
+    let propNodes = [];
+    function initArchitecturalNodes() {
+      const count = Math.max(9, Math.floor(width / 155));
+      propNodes = Array.from({ length: count }, (_, i) => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        size: 24 + Math.random() * 26,
-        speedY: 0.15 + Math.random() * 0.25,
+        scale: 0.75 + Math.random() * 0.55,
+        speedY: 0.14 + Math.random() * 0.22,
         phase: Math.random() * Math.PI * 2,
-        hasBuilding: i % 2 === 0
+        kind: i % 3, // 0: Modern House, 1: High-Rise Tower, 2: DEM Elevation Beacon
+        elev: Math.floor(45 + Math.random() * 280)
       }));
     }
-    initHexNodes();
+    initArchitecturalNodes();
 
-    // Procedural DEM Elevation Function
-    function getElevation(x, y, t) {
-      const nx = x * 0.0028;
-      const ny = y * 0.0028;
+    // Procedural Multi-Harmonic DEM Terrain Elevation
+    function getTerrainElevation(x, y, t) {
+      const nx = x * 0.0026;
+      const ny = y * 0.0026;
       return (
-        Math.sin(nx * 1.6 + t * 0.35) * Math.cos(ny * 1.4 - t * 0.25) +
-        0.5 * Math.sin(nx * 3.1 - ny * 2.2 + t * 0.4) +
-        0.25 * Math.cos(nx * 5.2 + ny * 4.5 - t * 0.3)
+        Math.sin(nx * 1.55 + t * 0.32) * Math.cos(ny * 1.38 - t * 0.24) +
+        0.52 * Math.sin(nx * 3.0 - ny * 2.15 + t * 0.38) +
+        0.26 * Math.cos(nx * 5.1 + ny * 4.3 - t * 0.28)
       );
     }
 
@@ -954,19 +1188,19 @@
       for (let r = 0; r < rows; r++) {
         grid[r] = new Float32Array(cols);
         for (let c = 0; c < cols; c++) {
-          grid[r][c] = getElevation(c * step, r * step, time);
+          grid[r][c] = getTerrainElevation(c * step, r * step, time);
         }
       }
 
-      const levels = [-1.1, -0.75, -0.4, -0.05, 0.3, 0.65, 1.0];
+      const isoLevels = [-1.15, -0.8, -0.45, -0.1, 0.25, 0.6, 0.95];
 
-      levels.forEach((iso, idx) => {
-        const isMajor = idx % 2 === 0;
+      isoLevels.forEach((iso, idx) => {
+        const isIndexContour = idx % 2 === 0;
         ctx.beginPath();
-        ctx.strokeStyle = isMajor
-          ? 'rgba(52, 211, 153, 0.18)'
+        ctx.strokeStyle = isIndexContour
+          ? 'rgba(52, 211, 153, 0.19)'
           : 'rgba(56, 189, 248, 0.09)';
-        ctx.lineWidth = isMajor ? 1.25 : 0.75;
+        ctx.lineWidth = isIndexContour ? 1.3 : 0.75;
 
         for (let r = 0; r < rows - 1; r++) {
           for (let c = 0; c < cols - 1; c++) {
@@ -977,23 +1211,19 @@
 
             const x = c * step;
             const y = r * step;
-
             const pts = [];
+
             if ((v0 < iso) !== (v1 < iso)) {
-              const frac = (iso - v0) / (v1 - v0);
-              pts.push([x + frac * step, y]);
+              pts.push([x + ((iso - v0) / (v1 - v0)) * step, y]);
             }
             if ((v1 < iso) !== (v2 < iso)) {
-              const frac = (iso - v1) / (v2 - v1);
-              pts.push([x + step, y + frac * step]);
+              pts.push([x + step, y + ((iso - v1) / (v2 - v1)) * step]);
             }
             if ((v2 < iso) !== (v3 < iso)) {
-              const frac = (iso - v2) / (v3 - v2);
-              pts.push([x + (1 - frac) * step, y + step]);
+              pts.push([x + (1 - (iso - v2) / (v3 - v2)) * step, y + step]);
             }
             if ((v3 < iso) !== (v0 < iso)) {
-              const frac = (iso - v3) / (v0 - v3);
-              pts.push([x, y + (1 - frac) * step]);
+              pts.push([x, y + (1 - (iso - v3) / (v0 - v3)) * step]);
             }
 
             if (pts.length >= 2) {
@@ -1004,69 +1234,121 @@
         }
         ctx.stroke();
       });
+
+      // Subtle Satellite Scan Line sweeping vertically
+      const scanY = ((time * 55) % (height + 160)) - 80;
+      const scanGrad = ctx.createLinearGradient(0, scanY - 45, 0, scanY + 15);
+      scanGrad.addColorStop(0, 'rgba(52, 211, 153, 0)');
+      scanGrad.addColorStop(0.85, 'rgba(52, 211, 153, 0.08)');
+      scanGrad.addColorStop(1, 'rgba(103, 232, 249, 0.22)');
+      ctx.fillStyle = scanGrad;
+      ctx.fillRect(0, scanY - 45, width, 60);
     }
 
-    function drawHexagonAndProperty(node) {
-      const parallaxX = ((mouseX / width) - 0.5) * 18;
-      const parallaxY = ((mouseY / height) - 0.5) * 18;
-      const cx = node.x + parallaxX;
-      const cy = node.y + parallaxY;
-      const r = node.size;
-      const pulse = 0.5 + 0.5 * Math.sin(time * 2 + node.phase);
+    function drawArchitecturalNode(node) {
+      const px = ((mouseX / width) - 0.5) * 20;
+      const py = ((mouseY / height) - 0.5) * 20;
+      const cx = node.x + px;
+      const cy = node.y + py;
+      const s = node.scale;
+      const pulse = 0.5 + 0.5 * Math.sin(time * 2.1 + node.phase);
 
-      // Draw H3 Hexagon
+      // Isometric Land Parcel Base Diamond
+      const dw = 26 * s;
+      const dh = 13 * s;
       ctx.beginPath();
-      for (let i = 0; i < 6; i++) {
-        const angle = (Math.PI / 3) * i - Math.PI / 6;
-        const px = cx + r * Math.cos(angle);
-        const py = cy + r * 0.72 * Math.sin(angle);
-        if (i === 0) ctx.moveTo(px, py);
-        else ctx.lineTo(px, py);
-      }
+      ctx.moveTo(cx, cy - dh);
+      ctx.lineTo(cx + dw, cy);
+      ctx.lineTo(cx, cy + dh);
+      ctx.lineTo(cx - dw, cy);
       ctx.closePath();
-      ctx.fillStyle = `rgba(16, 185, 129, ${0.03 + pulse * 0.04})`;
+      ctx.fillStyle = `rgba(16, 185, 129, ${0.03 + pulse * 0.035})`;
       ctx.fill();
-      ctx.strokeStyle = `rgba(52, 211, 153, ${0.18 + pulse * 0.22})`;
+      ctx.strokeStyle = `rgba(52, 211, 153, ${0.22 + pulse * 0.2})`;
       ctx.lineWidth = 1;
       ctx.stroke();
 
-      // Draw Minimalist Isometric Property Wireframe inside selected hexagons
-      if (node.hasBuilding) {
-        const bw = r * 0.44;
-        const bh = r * 0.55;
-        ctx.strokeStyle = `rgba(103, 232, 249, ${0.24 + pulse * 0.25})`;
-        ctx.lineWidth = 1.1;
+      if (node.kind === 0) {
+        // Isometric Modern Residential House Wireframe
+        const bw = 13 * s;
+        const bh = 14 * s;
+        ctx.strokeStyle = `rgba(103, 232, 249, ${0.28 + pulse * 0.25})`;
+        ctx.lineWidth = 1.15;
 
-        // Building body
-        ctx.strokeRect(cx - bw / 2, cy - bh, bw, bh);
-        // Pitched roof
+        // Left & Right Isometric Walls
         ctx.beginPath();
-        ctx.moveTo(cx - bw * 0.65, cy - bh);
-        ctx.lineTo(cx, cy - bh - r * 0.28);
-        ctx.lineTo(cx + bw * 0.65, cy - bh);
+        ctx.moveTo(cx - bw, cy);
+        ctx.lineTo(cx - bw, cy - bh);
+        ctx.lineTo(cx, cy - bh + 5 * s);
+        ctx.lineTo(cx + bw, cy - bh);
+        ctx.lineTo(cx + bw, cy);
+        ctx.moveTo(cx, cy + 5 * s);
+        ctx.lineTo(cx, cy - bh + 5 * s);
         ctx.stroke();
+
+        // Pitched Roof
+        ctx.beginPath();
+        ctx.moveTo(cx - bw - 2 * s, cy - bh);
+        ctx.lineTo(cx, cy - bh - 9 * s);
+        ctx.lineTo(cx + bw + 2 * s, cy - bh);
+        ctx.stroke();
+      } else if (node.kind === 1) {
+        // Isometric Commercial / Apartment Tower Wireframe
+        const tw = 11 * s;
+        const th = 28 * s;
+        ctx.strokeStyle = `rgba(52, 211, 153, ${0.28 + pulse * 0.26})`;
+        ctx.lineWidth = 1.15;
+
+        ctx.beginPath();
+        ctx.moveTo(cx - tw, cy);
+        ctx.lineTo(cx - tw, cy - th);
+        ctx.lineTo(cx, cy - th - 5 * s);
+        ctx.lineTo(cx + tw, cy - th);
+        ctx.lineTo(cx + tw, cy);
+        ctx.moveTo(cx - tw, cy - th);
+        ctx.lineTo(cx, cy - th + 5 * s);
+        ctx.lineTo(cx + tw, cy - th);
+        ctx.moveTo(cx, cy + 5 * s);
+        ctx.lineTo(cx, cy - th + 5 * s);
+        ctx.stroke();
+      } else {
+        // DEM Elevation Telemetry Pin
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.lineTo(cx, cy - 18 * s);
+        ctx.strokeStyle = `rgba(110, 231, 183, ${0.35 + pulse * 0.3})`;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(cx, cy - 20 * s, 2.5 * s, 0, Math.PI * 2);
+        ctx.fillStyle = '#34d399';
+        ctx.fill();
+
+        ctx.font = '600 9px "JetBrains Mono", monospace';
+        ctx.fillStyle = `rgba(167, 243, 208, ${0.32 + pulse * 0.25})`;
+        ctx.fillText(`+${node.elev}m DEM`, cx + 6 * s, cy - 17 * s);
       }
     }
 
-    function animate() {
+    function animateEngine() {
       time += 0.012;
       ctx.clearRect(0, 0, width, height);
 
       drawDEMContours();
 
-      hexNodes.forEach((node) => {
+      propNodes.forEach((node) => {
         node.y -= node.speedY;
-        if (node.y < -60) {
-          node.y = height + 60;
+        if (node.y < -70) {
+          node.y = height + 70;
           node.x = Math.random() * width;
         }
-        drawHexagonAndProperty(node);
+        drawArchitecturalNode(node);
       });
 
-      requestAnimationFrame(animate);
+      requestAnimationFrame(animateEngine);
     }
 
-    animate();
+    animateEngine();
   </script>
 </body>
 </html>
